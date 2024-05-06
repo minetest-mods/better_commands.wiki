@@ -1,1 +1,1 @@
-Welcome to the Better Commands wiki!
+Welcome to the Better Commands wiki! Hopefully there will be stuff here soon.
