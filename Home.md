@@ -1,1 +1,1 @@
-Welcome to the Better Commands wiki! Currently, there isn't much here. I'm slowly adding stuff, mostly copying from the Minecraft Wiki.
+The Better Commands wiki (WIP) can be found [here](https://thepython10110.gitbook.io/better-commands).
