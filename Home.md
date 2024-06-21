@@ -1,1 +1,1 @@
-The Better Commands wiki (WIP) can be found [here](https://thepython10110.gitbook.io/better-commands).
+The Better Commands wiki can be found [here](https://thepython10110.gitbook.io/better-commands).
